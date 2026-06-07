@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_06_07_150356) do
+ActiveRecord::Schema[8.1].define(version: 2026_06_07_154033) do
   create_table "posts", force: :cascade do |t|
     t.text "body"
     t.datetime "created_at", null: false
@@ -27,5 +27,5 @@ ActiveRecord::Schema[8.1].define(version: 2026_06_07_150356) do
     t.datetime "updated_at", null: false
   end
 
-  add_foreign_key "posts", "creators"
+  add_foreign_key "posts", "users", column: "creator_id"
 end

@@ -7,3 +7,5 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+user = User.create!(name: "Isaac", email: "Isaac@example.com")
+user.posts.create!(title: "First Post", body: "Hello world")
