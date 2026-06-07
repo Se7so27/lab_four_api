@@ -1,0 +1,260 @@
+{
+  "info": {
+    "_postman_id": "fdaef755-87ae-4ef5-9588-0a2718907e6b",
+    "name": "rails_api Copy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "get all users",
+          "id": "d59cf618-52df-45d3-bdf2-c90651438546",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/users",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get user by id",
+          "id": "7a5ee439-434e-4c03-bdac-1dbe28c4ed1e",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/users/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "users",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create user",
+          "id": "d267ab6a-412a-43a3-824b-e3e43a022834",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Isaac\",\r\n    \"email\": \"isaac2@user\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/users",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "id": "0428ee91-0182-4276-889d-035042ec2ed9",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Isaac Nady\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/users/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "users",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "id": "1cfaa553-2a34-489d-bebc-5358cacd0844",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/users/3",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "users",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "04857ac0-7742-4d5b-b19b-e1b6a503442c"
+    },
+    {
+      "name": "Posts",
+      "item": [
+        {
+          "name": "Create",
+          "id": "a82ba5f5-70aa-4789-aa11-d09289667ab3",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\":\"first post\",\r\n    \"body\":\"this is my first post from postman\",\r\n    \"creator_id\":1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/posts",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "posts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all posts",
+          "id": "79e8862b-c9e3-43c6-9528-0266bb0c7295",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/posts",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "posts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get by id",
+          "id": "cf598320-31e5-4cbc-9815-cd3157c12b0d",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/posts/3",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "posts",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "id": "a0229d82-5347-422c-8eb9-9dac2e663d9a",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\":\"modified post\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base}}/posts/1",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "posts",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "id": "2ff6d6ed-c8f7-4473-bcf6-60cd377beb66",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/posts/4",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "posts",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "d4cd0f23-1ec3-48e9-b98c-63016b09e024"
+    }
+  ],
+  "variable": [
+    {
+      "id": "293d7ab9-4953-4e69-bf3d-9a5f3b08f54a",
+      "key": "base",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
